@@ -1,5 +1,24 @@
-## Hi there 👋
+# Hi, I'm Cristián Andrade
 
+Junior Full-stack Developer.
+
+I'm currently learning and building projects with:
+
+- C#
+- .NET
+- Entity Framework Core
+- SQL
+- Linux
+- Git
+
+This profile documents my projects, learning process, and growth as a developer.
+
+## Connect with me
+
+- LinkedIn
+- Instagram
+- X
+- Website: cristianandrade.dev
 <!--
 **cristianandrade06/cristianandrade06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
